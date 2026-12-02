@@ -1,0 +1,62 @@
+# ==========================================
+# KSITM LOST AND FOUND - GITIGNORE
+# ==========================================
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+storage/logs/*
+!storage/logs/.gitkeep
+
+# User uploaded files
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# PHP temporary and backup files
+*.cache
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.old
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Test and coverage files
+.phpunit.cache/
+.phpunit.result.cache
+coverage/
+
+# Debug files
+php_errors.log
+debug.log
+error_log
+
+# Backup archives
+*.sql.gz
+*.zip
+*.tar
+*.tar.gz
+
+# Local database files
+*.sqlite
+*.sqlite3
